@@ -21,7 +21,7 @@ club_name = "MMPS FC"
 # B. PERFORMANCE STATISTICS
 matches_played = 15
 minutes_played = 1200
-goals_scored = 8
+goals_scored = 13
 assists_recorded = 5
 yellow_cards = 1
 red_cards = 0
